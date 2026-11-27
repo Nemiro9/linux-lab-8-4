@@ -39,3 +39,5 @@ jobs:
           docker tag lab8-app "$IMAGE:$GITHUB_SHA"
           docker push "$IMAGE:latest"
           docker push "$IMAGE:$GITHUB_SHA"
+          docker tag lab8-app ghcr.io/nemiro9/linux-lab-8-10:latest
+          docker push ghcr.io/nemiro9/linux-lab-8-10:latest
